@@ -48,10 +48,10 @@ RUN apt-get update && \
     apt-utils=3.2.1ubuntu0.1 \
     gettext=0.23.2-1 \
     gnupg2=2.4.8-4ubuntu3.1 \
-    ca-certificates=20260816ubuntu0.26.04.2 \
+    ca-certificates=20261130ubuntu0.26.04.1 \
     lsb-release=12.1-2build1 \
     jq=1.8.1-4ubuntu2 \
-    zip=3.0-15ubuntu3 \
+    zip=3.0-15ubuntu3.1 \
     unzip=6.0-29ubuntu1 \
     nano=8.7.1-1ubuntu0.1 \
     vim=2:9.1.2141-1ubuntu4.10 \
