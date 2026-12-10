@@ -45,7 +45,7 @@ RUN apt-get update && \
     tzdata=2026f-0ubuntu0.26.04.1  \
     curl=8.18.0-1ubuntu2.8  \
     bash=5.3-2ubuntu1  \
-    apt-utils=3.2.1ubuntu0.1 \
+    apt-utils=3.2.2ubuntu0.1 \
     gettext=0.23.2-1 \
     gnupg2=2.4.8-4ubuntu3.1 \
     ca-certificates=20261130ubuntu0.26.04.1 \
