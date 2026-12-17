@@ -7,7 +7,7 @@ LABEL maintainer="UDX CAG Team"
 ARG AZURE_CLI_VERSION=2.94.1
 ARG PIP_VERSION=26.3.1
 ARG YQ_VERSION=4.55.1
-ARG GCLOUD_VERSION=594.0.1
+ARG GCLOUD_VERSION=596.0.0
 
 # Set base environment variables
 ENV DEBIAN_FRONTEND=noninteractive \
@@ -54,7 +54,7 @@ RUN apt-get update && \
     zip=3.0-15ubuntu3.1 \
     unzip=6.0-29ubuntu1 \
     nano=8.7.1-1ubuntu0.1 \
-    vim=2:9.1.2141-1ubuntu4.10 \
+    vim=2:9.1.2141-1ubuntu4.12 \
     python3.14=3.14.4-1ubuntu0.2 \
     python3.14-venv=3.14.4-1ubuntu0.2 \
     supervisor=4.3.0-1 && \
